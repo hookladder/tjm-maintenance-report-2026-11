@@ -13,7 +13,7 @@ I ran a full Wordfence scan after all the changes in this cycle were live. **No 
 
 <div class="shots single">
   <figure class="shot">
-    <a href="assets/wordfence-scan.jpg" target="_blank" rel="noopener"><img src="assets/wordfence-scan.jpg" alt="Wordfence scan complete: 0 results found"></a>
+    <a href="2026-11/assets/wordfence-scan.jpg" target="_blank" rel="noopener"><img src="2026-11/assets/wordfence-scan.jpg" alt="Wordfence scan complete: 0 results found"></a>
     <figcaption><b>Wordfence → Scan</b> Server state, file changes, malware, content safety, public files, passwords, vulnerabilities and user audit all passed.</figcaption>
   </figure>
 </div>

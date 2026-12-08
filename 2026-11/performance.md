@@ -8,11 +8,11 @@ I tested three representative templates: the **home page**, the **blog archive**
 
 <div class="shots">
   <figure class="shot">
-    <a href="assets/gtmetrix-before.jpg" target="_blank" rel="noopener"><img src="assets/gtmetrix-before.jpg" alt="GTmetrix before: grade C, 70% performance, TBT 1.0 s"></a>
+    <a href="2026-11/assets/gtmetrix-before.jpg" target="_blank" rel="noopener"><img src="2026-11/assets/gtmetrix-before.jpg" alt="GTmetrix before: grade C, 70% performance, TBT 1.0 s"></a>
     <figcaption><b>Before</b> Nov 1 · Grade C · 70% · TBT 1.0 s</figcaption>
   </figure>
   <figure class="shot">
-    <a href="assets/gtmetrix-after.jpg" target="_blank" rel="noopener"><img src="assets/gtmetrix-after.jpg" alt="GTmetrix after: grade A, 98% performance, TBT 0 ms"></a>
+    <a href="2026-11/assets/gtmetrix-after.jpg" target="_blank" rel="noopener"><img src="2026-11/assets/gtmetrix-after.jpg" alt="GTmetrix after: grade A, 98% performance, TBT 0 ms"></a>
     <figcaption><b>After</b> Nov 1 · Grade A · 98% · TBT 0 ms</figcaption>
   </figure>
 </div>
@@ -44,22 +44,22 @@ CLS stays between **0 and 0.017** on every page and device.
 
 <div class="shots">
   <figure class="shot">
-    <a href="assets/pagespeed-home-mobile-before.png" target="_blank" rel="noopener"><img src="assets/pagespeed-home-mobile-before.png" alt="PageSpeed home mobile before: 54"></a>
+    <a href="2026-11/assets/pagespeed-home-mobile-before.png" target="_blank" rel="noopener"><img src="2026-11/assets/pagespeed-home-mobile-before.png" alt="PageSpeed home mobile before: 54"></a>
     <figcaption><b>Home · mobile, before</b> 54 · LCP 10.4 s · TBT 590 ms</figcaption>
   </figure>
   <figure class="shot">
-    <a href="assets/pagespeed-home-mobile-after.png" target="_blank" rel="noopener"><img src="assets/pagespeed-home-mobile-after.png" alt="PageSpeed home mobile after: 91"></a>
+    <a href="2026-11/assets/pagespeed-home-mobile-after.png" target="_blank" rel="noopener"><img src="2026-11/assets/pagespeed-home-mobile-after.png" alt="PageSpeed home mobile after: 91"></a>
     <figcaption><b>Home · mobile, after</b> 91 · LCP 3.3 s · TBT 0 ms · hero fully rendered</figcaption>
   </figure>
 </div>
 
 <div class="shots">
   <figure class="shot">
-    <a href="assets/pagespeed-home-desktop-before.png" target="_blank" rel="noopener"><img src="assets/pagespeed-home-desktop-before.png" alt="PageSpeed home desktop before: 94"></a>
+    <a href="2026-11/assets/pagespeed-home-desktop-before.png" target="_blank" rel="noopener"><img src="2026-11/assets/pagespeed-home-desktop-before.png" alt="PageSpeed home desktop before: 94"></a>
     <figcaption><b>Home · desktop, before</b> 94 · TBT 190 ms</figcaption>
   </figure>
   <figure class="shot">
-    <a href="assets/pagespeed-home-desktop-after.png" target="_blank" rel="noopener"><img src="assets/pagespeed-home-desktop-after.png" alt="PageSpeed home desktop after: 100"></a>
+    <a href="2026-11/assets/pagespeed-home-desktop-after.png" target="_blank" rel="noopener"><img src="2026-11/assets/pagespeed-home-desktop-after.png" alt="PageSpeed home desktop after: 100"></a>
     <figcaption><b>Home · desktop, after</b> 100 · LCP 0.5 s · TBT 0 ms</figcaption>
   </figure>
 </div>
